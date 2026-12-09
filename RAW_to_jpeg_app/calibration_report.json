@@ -1,0 +1,178 @@
+{
+  "pairs": [
+    {
+      "category": "cans on window",
+      "raw": "IMG_1391.CR2",
+      "reference": "P1080023.JPG",
+      "holdout": false,
+      "inliers": 24,
+      "samples": 0
+    },
+    {
+      "category": "cans on window",
+      "raw": "IMG_1392.CR2",
+      "reference": "P1080025.JPG",
+      "holdout": false,
+      "inliers": 5,
+      "samples": 0
+    },
+    {
+      "category": "cans on window",
+      "raw": "IMG_1396.CR2",
+      "reference": "P1080029.JPG",
+      "holdout": true,
+      "inliers": 16,
+      "samples": 0
+    },
+    {
+      "category": "color",
+      "raw": "IMG_1398.CR2",
+      "reference": "P1080033.JPG",
+      "holdout": false,
+      "inliers": 381,
+      "samples": 7201
+    },
+    {
+      "category": "color",
+      "raw": "IMG_1403.CR2",
+      "reference": "P1080036.JPG",
+      "holdout": false,
+      "inliers": 866,
+      "samples": 5986
+    },
+    {
+      "category": "color",
+      "raw": "IMG_1415.CR2",
+      "reference": "P1080044.JPG",
+      "holdout": true,
+      "inliers": 392,
+      "samples": 5987
+    },
+    {
+      "category": "greens",
+      "raw": "IMG_1418.CR2",
+      "reference": "P1080047.JPG",
+      "holdout": false,
+      "inliers": 773,
+      "samples": 5854
+    },
+    {
+      "category": "greens",
+      "raw": "IMG_1419.CR2",
+      "reference": "P1080048.JPG",
+      "holdout": false,
+      "inliers": 440,
+      "samples": 5596
+    },
+    {
+      "category": "greens",
+      "raw": "IMG_1452.CR2",
+      "reference": "P1080059.JPG",
+      "holdout": false,
+      "inliers": 255,
+      "samples": 4406
+    },
+    {
+      "category": "greens",
+      "raw": "IMG_1455.CR2",
+      "reference": "P1080062.JPG",
+      "holdout": false,
+      "inliers": 36,
+      "samples": 4425
+    },
+    {
+      "category": "greens",
+      "raw": "IMG_1457.CR2",
+      "reference": "P1080063.JPG",
+      "holdout": false,
+      "inliers": 117,
+      "samples": 4833
+    },
+    {
+      "category": "greens",
+      "raw": "IMG_1459.CR2",
+      "reference": "P1080065.JPG",
+      "holdout": true,
+      "inliers": 304,
+      "samples": 5503
+    },
+    {
+      "category": "sun",
+      "raw": "IMG_1406.CR2",
+      "reference": "P1080038.JPG",
+      "holdout": false,
+      "inliers": 157,
+      "samples": 5574
+    },
+    {
+      "category": "sun",
+      "raw": "IMG_1409.CR2",
+      "reference": "P1080039.JPG",
+      "holdout": false,
+      "inliers": 62,
+      "samples": 1558
+    },
+    {
+      "category": "sun",
+      "raw": "IMG_1416.CR2",
+      "reference": "P1080046.JPG",
+      "holdout": false,
+      "inliers": 338,
+      "samples": 5207
+    },
+    {
+      "category": "sun",
+      "raw": "IMG_1433.CR2",
+      "reference": "P1080051.JPG",
+      "holdout": true,
+      "inliers": 388,
+      "samples": 5087
+    },
+    {
+      "category": "sunset",
+      "raw": "IMG_1464.CR2",
+      "reference": "P1080067.JPG",
+      "holdout": false,
+      "inliers": 213,
+      "samples": 5558
+    },
+    {
+      "category": "sunset",
+      "raw": "IMG_1465.CR2",
+      "reference": "P1080068.JPG",
+      "holdout": false,
+      "inliers": 5,
+      "samples": 0
+    },
+    {
+      "category": "sunset",
+      "raw": "IMG_1468.CR2",
+      "reference": "P1080069.JPG",
+      "holdout": false,
+      "inliers": 4,
+      "samples": 0
+    },
+    {
+      "category": "sunset",
+      "raw": "IMG_1470.CR2",
+      "reference": "P1080070.JPG",
+      "holdout": true,
+      "inliers": 265,
+      "samples": 4284
+    }
+  ],
+  "train_accepted": 11,
+  "holdout_accepted": 4,
+  "holdout_metric_baseline": [
+    0.036801720038056374,
+    0.013591188238933682
+  ],
+  "holdout_metric_fit": [
+    0.03306085169161081,
+    0.013619510349565036
+  ],
+  "metric_description": [
+    "median absolute luminance error after per-pair offset",
+    "mean absolute chroma error (sRGB units)"
+  ]
+}

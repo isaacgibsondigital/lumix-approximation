@@ -1,0 +1,60 @@
+{
+  "name": "Lumix ZS5 Gen 1.1",
+  "tone_x": [
+    0.0,
+    0.07999999821186066,
+    0.20000000298023224,
+    0.4000000059604645,
+    0.6000000238418579,
+    0.800000011920929,
+    0.949999988079071,
+    1.0
+  ],
+  "tone_y": [
+    0.0,
+    0.0670947112608701,
+    0.18854111218824982,
+    0.4052201095968485,
+    0.6007637649774551,
+    0.8195591829717159,
+    0.9534795373678208,
+    1.0
+  ],
+  "chroma_matrix": [
+    [
+      0.9952708049209851,
+      9.8151035743686e-05,
+      0.013227239076289773
+    ],
+    [
+      0.0013549876366507803,
+      1.000496466241096,
+      -0.0031788382842667003
+    ],
+    [
+      0.019371526801713043,
+      -0.01613083166338942,
+      1.0420214986531326
+    ]
+  ],
+  "bloom_strength": 0.18,
+  "bloom_threshold": 0.72,
+  "bloom_radius_fraction": 0.018,
+  "local_softness": 0.12,
+  "notes": "Gen 1.1: blue hue direction informed by median aligned samples; other style values are provisional visual tuning, not a new fitted 1:1 match. Level I is the reference target.",
+  "style_tone_delta": [
+    0,
+    -0.038,
+    -0.075,
+    -0.071,
+    -0.025,
+    0.013,
+    -0.009,
+    0
+  ],
+  "style_saturation_delta": 0.32,
+  "blue_hue_deg": -7.5,
+  "blue_saturation_add": 0.055,
+  "blue_value_delta": -0.025,
+  "green_saturation_add": 0.035
+}
